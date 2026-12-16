@@ -1,7 +1,0 @@
-[Desktop Entry]
-Type=Service
-ServiceTypes=Krita/PythonPlugin
-X-KDE-Library=animation_frame_actions
-X-Python-2-Compatible=false
-Name=Animation Frame Actions
-Comment=Duplicate, clone, delete, or swap animation frames from the Tools > Scripts menu.
