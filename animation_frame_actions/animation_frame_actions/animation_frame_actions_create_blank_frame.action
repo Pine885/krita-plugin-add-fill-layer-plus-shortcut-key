@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ActionCollection version="2" name="AnimationFrameActions">
+    <Actions category="AnimationFrameActions">
+        <text>Animation Frame Actions</text>
+
+        <Action name="animation_frame_actions_create_blank_frame">
+            <icon></icon>
+            <text>Create Blank Frame</text>
+            <whatsThis>Insert a blank frame after the current one and move to it. On a held frame, make the blank frame at the current frame.</whatsThis>
+            <toolTip>Insert a blank frame and move forward</toolTip>
+            <iconText>Create Blank Frame</iconText>
+            <activationFlags>1000</activationFlags>
+            <activationConditions>0</activationConditions>
+            <shortcut></shortcut>
+            <isCheckable>false</isCheckable>
+            <statusTip>Insert a blank frame and move forward.</statusTip>
+        </Action>
+    </Actions>
+</ActionCollection>

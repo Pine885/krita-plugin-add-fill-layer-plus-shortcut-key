@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ActionCollection version="2" name="AnimationFrameActions">
+    <Actions category="AnimationFrameActions">
+        <text>Animation Frame Actions</text>
+
+        <Action name="animation_frame_actions_insert_hold_frame">
+            <icon></icon>
+            <text>Insert Hold Frame</text>
+            <whatsThis>Insert a hold frame after the current frame and move to it.</whatsThis>
+            <toolTip>Insert a hold frame and move forward</toolTip>
+            <iconText>Insert Hold Frame</iconText>
+            <activationFlags>1000</activationFlags>
+            <activationConditions>0</activationConditions>
+            <shortcut></shortcut>
+            <isCheckable>false</isCheckable>
+            <statusTip>Insert a hold frame and move forward.</statusTip>
+        </Action>
+    </Actions>
+</ActionCollection>
